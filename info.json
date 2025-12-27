@@ -1,0 +1,15 @@
+{
+    "name": "space_tree_agriculture",
+    "version": "0.1.1",
+    "title": "Space Tree Agriculture",
+    "author": "Talandar",
+    "dependencies": [
+        "base >= 2.0",
+        "space-age",
+        "? lignumis",
+        "? pelagos"
+    ],
+    "description": "This mod adds space-compatible trees and space platform landfill, allowing you to cultivate wood in zero pressure environments using agricultural towers.",
+    "factorio_version": "2.0",
+    "space_travel_required": true
+}
